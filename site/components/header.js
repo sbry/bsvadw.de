@@ -58,6 +58,7 @@ const Header = () => {
                         className={"nav-icon-link"}
                     > <img src="/images/icon/calendar-1.svg" className={"w-5 h-5 mt-0.5 object-contain"}/>
                     </ActiveLink>
+{/*
                     <ActiveLink
                         key="Hallenkalender 2"
                         href="/kalender2"
@@ -74,6 +75,7 @@ const Header = () => {
                     > <img src="/images/icon/calendar-j.svg" className={"w-5 h-5 mt-0.5 object-contain"}/>
                     </ActiveLink>
 
+*/}
                     <ActiveLink
                         key="LpzRechner"
                         href="/lpz"

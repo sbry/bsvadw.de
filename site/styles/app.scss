@@ -17,6 +17,8 @@ $highlight:           saturate($color, 20%);
 $active:              lighten(saturate($color, 20%), 5%);
 $post-it-color-light: #fef18a;
 $post-it-color-dark:  #fde420;
+$nav-shadow-inactive: 0 0.08rem 0.2rem rgba(0, 0, 0, 0.35);
+$nav-shadow-active:   0 0 0.35rem rgba(255, 255, 255, 0.5);
 
 :root {
     font-size: calc(1rem + 0.25vw);
@@ -71,15 +73,19 @@ a {
 nav.nav-text-clamp {
     a {
         @apply border border-transparent border-b-0 rounded-t-lg rounded-b-none px-2 sm:px-3 py-1 no-underline mb-0 mr-0 sm:mr-3;
+        box-shadow: $nav-shadow-inactive;
     }
     a.active {
-        @apply border border-white border-b-0 rounded-t-lg rounded-b-none px-2 sm:px-3 py-1 no-underline mb-0 mr-0 sm:mr-3;
+        @apply border border-transparent border-b-0 rounded-t-lg rounded-b-none px-2 sm:px-3 py-1 no-underline mb-0 mr-0 sm:mr-3;
+        box-shadow: $nav-shadow-active;
     }
     a.nav-icon-link {
         @apply border border-transparent border-b-0 rounded-t-lg rounded-b-none px-1 sm:px-2 mb-0 mr-0 sm:mr-3;
+        box-shadow: $nav-shadow-inactive;
     }
     a.nav-icon-link.active {
-        @apply border border-white border-b-0 rounded-t-lg rounded-b-none px-1 sm:px-1.5 mb-0 mr-0 sm:mr-3 !important;
+        @apply border border-transparent border-b-0 rounded-t-lg rounded-b-none px-1 sm:px-1.5 mb-0 mr-0 sm:mr-3 !important;
+        box-shadow: $nav-shadow-active;
     }
 }
 
