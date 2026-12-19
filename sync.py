@@ -20,7 +20,7 @@ else:
 logger = logging.getLogger()
 ##
 #
-KNOWN_CALENDARS = ["HEIMSPIELE_HALLE1", "TERMINE_HALLE2", "TERMINE_HALLE1", 'TERMINE_JUGEND']
+KNOWN_CALENDARS = ["HEIMSPIELE_HALLE1", "TERMINE_HALLE1"]
 
 
 def check_env():
@@ -136,6 +136,30 @@ def push_ics():
                 try:
                     remoteConnection.storbinary(f"STOR {basePath.name}", fh)
                     remoteConnection.sendcmd(f"SITE CHMOD 644 {basePath.name}")
+                except Exception as e:
+                    logger.exception(e)
+                    pass
+                pass
+            pass
+            filePath = pathlib.Path("site/public/bettv-data") / get_filename('bettv.json')
+            # first the parent
+            try:
+                remoteConnection.mkd('./' + str(filePath.parent))
+            except ftplib.error_perm as e:
+                pass
+            except Exception as e:
+                logger.exception(e)
+            try:
+                remoteConnection.sendcmd(f"SITE CHMOD 755 {filePath.parent}")
+            except ftplib.error_perm as e:
+                pass
+            except Exception as e:
+                logger.exception(e)
+            # and the file
+            with basePath.open("rb") as fh:
+                try:
+                    remoteConnection.storbinary(f"STOR {filePath.name}", fh)
+                    remoteConnection.sendcmd(f"SITE CHMOD 644 {filePath.name}")
                 except Exception as e:
                     logger.exception(e)
                     pass
