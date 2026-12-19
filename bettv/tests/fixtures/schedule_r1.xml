@@ -1,0 +1,685 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+   <Spielplan>
+     <Verband>Berliner Tisch-Tennis Verband e.V.</Verband>
+     <Liga>Bezirksliga C (26/27)</Liga>
+     <Ligalink>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917</Ligalink>
+     <Datum>19.12.2026</Datum>
+     <Zeit>18:34</Zeit>
+     <Content>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>2</Nr>
+       <Tag>Do</Tag>
+       <Datum>2026-09-03T19:00:00</Datum>
+       <Zeit>19:00</Zeit>
+       <Heimmannschaft>TuS Lichterfelde</Heimmannschaft>
+       <HeimTeamID>139534</HeimTeamID>
+       <Gastmannschaft>SG Bergmann-Borsig</Gastmannschaft>
+       <GastTeamID>139243</GastTeamID>
+       <SpSt>Berlin - Grundschule am Karpfenteich</SpSt>
+       <Ergebnis>9 : 1</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037181</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>6</Nr>
+       <Tag>Do</Tag>
+       <Datum>2026-09-10T19:15:00</Datum>
+       <Zeit>19:15</Zeit>
+       <Heimmannschaft>Tennis Borussia</Heimmannschaft>
+       <HeimTeamID>139518</HeimTeamID>
+       <Gastmannschaft>BSV A. d. Wissenschaften</Gastmannschaft>
+       <GastTeamID>139223</GastTeamID>
+       <SpSt>Berlin-Neuk&#246;lln - Turnhalle Karl Weise Schule</SpSt>
+       <Ergebnis>7 : 3</Ergebnis>
+       <Kennzeichnung>Verlegt </Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037183</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>9</Nr>
+       <Tag>Mo</Tag>
+       <Datum>2026-09-14T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>SV Lichtenberg 47 II</Heimmannschaft>
+       <HeimTeamID>139365</HeimTeamID>
+       <Gastmannschaft>Olympischer SC II</Gastmannschaft>
+       <GastTeamID>139420</GastTeamID>
+       <SpSt>Berlin (Marzahn) - Sporthalle 2 der Grundschule unter dem Regenbogen </SpSt>
+       <Ergebnis>6 : 4</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037185</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>11</Nr>
+       <Tag>Mi</Tag>
+       <Datum>2026-09-16T19:00:00</Datum>
+       <Zeit>19:00</Zeit>
+       <Heimmannschaft>SG Bergmann-Borsig</Heimmannschaft>
+       <HeimTeamID>139243</HeimTeamID>
+       <Gastmannschaft>TTC Blau-Gold V</Gastmannschaft>
+       <GastTeamID>139598</GastTeamID>
+       <SpSt>Berlin - Rosa-Luxemburg-Gymnasium</SpSt>
+       <Ergebnis>10 : 0 kl</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037186</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>7</Nr>
+       <Tag>Do</Tag>
+       <Datum>2026-09-17T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>SV Blau-Wei&#223; Petershagen</Heimmannschaft>
+       <HeimTeamID>139429</HeimTeamID>
+       <Gastmannschaft>TuS Lichterfelde</Gastmannschaft>
+       <GastTeamID>139534</GastTeamID>
+       <SpSt>Petershagen - Turnhalle der Grundschule</SpSt>
+       <Ergebnis>6 : 4</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037184</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>12</Nr>
+       <Tag>So</Tag>
+       <Datum>2026-09-20T11:00:00</Datum>
+       <Zeit>11:00</Zeit>
+       <Heimmannschaft>SC Eintracht Berlin</Heimmannschaft>
+       <HeimTeamID>139295</HeimTeamID>
+       <Gastmannschaft>BSV A. d. Wissenschaften</Gastmannschaft>
+       <GastTeamID>139223</GastTeamID>
+       <SpSt>Berlin-Hellersdorf - Sporthalle der ehemaligen Scheldrick-Grundschule</SpSt>
+       <Ergebnis>4 : 6</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037187</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>17</Nr>
+       <Tag>Do</Tag>
+       <Datum>2026-09-24T19:15:00</Datum>
+       <Zeit>19:15</Zeit>
+       <Heimmannschaft>Tennis Borussia</Heimmannschaft>
+       <HeimTeamID>139518</HeimTeamID>
+       <Gastmannschaft>SV Lichtenberg 47 II</Gastmannschaft>
+       <GastTeamID>139365</GastTeamID>
+       <SpSt>Berlin-Neuk&#246;lln - Turnhalle Karl Weise Schule</SpSt>
+       <Ergebnis>8 : 2</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037191</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>14</Nr>
+       <Tag>So</Tag>
+       <Datum>2026-09-27T17:00:00</Datum>
+       <Zeit>17:00</Zeit>
+       <Heimmannschaft>TTC Blau-Gold V</Heimmannschaft>
+       <HeimTeamID>139598</HeimTeamID>
+       <Gastmannschaft>SV Blau-Wei&#223; Petershagen</Gastmannschaft>
+       <GastTeamID>139429</GastTeamID>
+       <SpSt>Berlin - Ecke Seestr. &amp; Reinickendorfer Stra&#223;e</SpSt>
+       <Ergebnis>7 : 3</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037189</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>21</Nr>
+       <Tag>Mo</Tag>
+       <Datum>2026-09-28T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>SV Lichtenberg 47 II</Heimmannschaft>
+       <HeimTeamID>139365</HeimTeamID>
+       <Gastmannschaft>BSV A. d. Wissenschaften</Gastmannschaft>
+       <GastTeamID>139223</GastTeamID>
+       <SpSt>Berlin (Marzahn) - Sporthalle 2 der Grundschule unter dem Regenbogen </SpSt>
+       <Ergebnis>6 : 4</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037194</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>23</Nr>
+       <Tag>Mi</Tag>
+       <Datum>2026-09-30T19:00:00</Datum>
+       <Zeit>19:00</Zeit>
+       <Heimmannschaft>SG Bergmann-Borsig</Heimmannschaft>
+       <HeimTeamID>139243</HeimTeamID>
+       <Gastmannschaft>Olympischer SC II</Gastmannschaft>
+       <GastTeamID>139420</GastTeamID>
+       <SpSt>Berlin - Rosa-Luxemburg-Gymnasium</SpSt>
+       <Ergebnis>1 : 9</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037195</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>20</Nr>
+       <Tag>Do</Tag>
+       <Datum>2026-10-01T19:00:00</Datum>
+       <Zeit>19:00</Zeit>
+       <Heimmannschaft>TuS Lichterfelde</Heimmannschaft>
+       <HeimTeamID>139534</HeimTeamID>
+       <Gastmannschaft>TTC Blau-Gold V</Gastmannschaft>
+       <GastTeamID>139598</GastTeamID>
+       <SpSt>Berlin - Grundschule am Karpfenteich</SpSt>
+       <Ergebnis>8 : 2</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037193</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>15</Nr>
+       <Tag>Fr</Tag>
+       <Datum>2026-10-02T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>SV Motor Wildau</Heimmannschaft>
+       <HeimTeamID>139544</HeimTeamID>
+       <Gastmannschaft>SG Bergmann-Borsig</Gastmannschaft>
+       <GastTeamID>139243</GastTeamID>
+       <SpSt>Wildau - Ludwig Witth&#246;ft Oberschule  - Wildau</SpSt>
+       <Ergebnis>10 : 0</Ergebnis>
+       <Kennzeichnung>Verlegt </Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037190</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>28</Nr>
+       <Tag>Do</Tag>
+       <Datum>2026-10-08T19:15:00</Datum>
+       <Zeit>19:15</Zeit>
+       <Heimmannschaft>Tennis Borussia</Heimmannschaft>
+       <HeimTeamID>139518</HeimTeamID>
+       <Gastmannschaft>SG Bergmann-Borsig</Gastmannschaft>
+       <GastTeamID>139243</GastTeamID>
+       <SpSt>Berlin-Neuk&#246;lln - Turnhalle Karl Weise Schule</SpSt>
+       <Ergebnis>10 : 0</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037199</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>27</Nr>
+       <Tag>Fr</Tag>
+       <Datum>2026-10-09T19:00:00</Datum>
+       <Zeit>19:00</Zeit>
+       <Heimmannschaft>Olympischer SC II</Heimmannschaft>
+       <HeimTeamID>139420</HeimTeamID>
+       <Gastmannschaft>SV Blau-Wei&#223; Petershagen</Gastmannschaft>
+       <GastTeamID>139429</GastTeamID>
+       <SpSt>Berlin (Sch&#246;neberg) - L&#246;cknitz-Grundschule</SpSt>
+       <Ergebnis>7 : 3</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037198</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>26</Nr>
+       <Tag>Fr</Tag>
+       <Datum>2026-10-09T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>SV Motor Wildau</Heimmannschaft>
+       <HeimTeamID>139544</HeimTeamID>
+       <Gastmannschaft>TuS Lichterfelde</Gastmannschaft>
+       <GastTeamID>139534</GastTeamID>
+       <SpSt>Wildau - Ludwig Witth&#246;ft Oberschule  - Wildau</SpSt>
+       <Ergebnis>6 : 4</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037197</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>25</Nr>
+       <Tag>So</Tag>
+       <Datum>2026-10-11T17:00:00</Datum>
+       <Zeit>17:00</Zeit>
+       <Heimmannschaft>TTC Blau-Gold V</Heimmannschaft>
+       <HeimTeamID>139598</HeimTeamID>
+       <Gastmannschaft>SC Eintracht Berlin</Gastmannschaft>
+       <GastTeamID>139295</GastTeamID>
+       <SpSt>Berlin - Ecke Seestr. &amp; Reinickendorfer Stra&#223;e</SpSt>
+       <Ergebnis>7 : 3</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037196</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>32</Nr>
+       <Tag>Do</Tag>
+       <Datum>2026-10-15T19:00:00</Datum>
+       <Zeit>19:00</Zeit>
+       <Heimmannschaft>TuS Lichterfelde</Heimmannschaft>
+       <HeimTeamID>139534</HeimTeamID>
+       <Gastmannschaft>Olympischer SC II</Gastmannschaft>
+       <GastTeamID>139420</GastTeamID>
+       <SpSt>Berlin - Grundschule am Karpfenteich</SpSt>
+       <Ergebnis>6 : 4</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037201</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>31</Nr>
+       <Tag>Do</Tag>
+       <Datum>2026-10-15T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>SV Blau-Wei&#223; Petershagen</Heimmannschaft>
+       <HeimTeamID>139429</HeimTeamID>
+       <Gastmannschaft>Tennis Borussia</Gastmannschaft>
+       <GastTeamID>139518</GastTeamID>
+       <SpSt>Petershagen - Turnhalle der Grundschule</SpSt>
+       <Ergebnis>5 : 5</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037200</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>4</Nr>
+       <Tag>Fr</Tag>
+       <Datum>2026-10-16T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>SV Motor Wildau</Heimmannschaft>
+       <HeimTeamID>139544</HeimTeamID>
+       <Gastmannschaft>SV Lichtenberg 47 II</Gastmannschaft>
+       <GastTeamID>139365</GastTeamID>
+       <SpSt>Wildau - Ludwig Witth&#246;ft Oberschule  - Wildau</SpSt>
+       <Ergebnis>10 : 0</Ergebnis>
+       <Kennzeichnung>Verlegt </Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037182</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>36</Nr>
+       <Tag>So</Tag>
+       <Datum>2026-10-18T11:00:00</Datum>
+       <Zeit>11:00</Zeit>
+       <Heimmannschaft>SC Eintracht Berlin</Heimmannschaft>
+       <HeimTeamID>139295</HeimTeamID>
+       <Gastmannschaft>SV Lichtenberg 47 II</Gastmannschaft>
+       <GastTeamID>139365</GastTeamID>
+       <SpSt>Berlin-Hellersdorf - Sporthalle der ehemaligen Scheldrick-Grundschule</SpSt>
+       <Ergebnis>8 : 2</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037204</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>33</Nr>
+       <Tag>So</Tag>
+       <Datum>2026-10-18T17:00:00</Datum>
+       <Zeit>17:00</Zeit>
+       <Heimmannschaft>TTC Blau-Gold V</Heimmannschaft>
+       <HeimTeamID>139598</HeimTeamID>
+       <Gastmannschaft>SV Motor Wildau</Gastmannschaft>
+       <GastTeamID>139544</GastTeamID>
+       <SpSt>Berlin - Ecke Seestr. &amp; Reinickendorfer Stra&#223;e</SpSt>
+       <Ergebnis>4 : 6</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037202</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>13</Nr>
+       <Tag>Di</Tag>
+       <Datum>2026-10-27T19:00:00</Datum>
+       <Zeit>19:00</Zeit>
+       <Heimmannschaft>TuS Lichterfelde</Heimmannschaft>
+       <HeimTeamID>139534</HeimTeamID>
+       <Gastmannschaft>SC Eintracht Berlin</Gastmannschaft>
+       <GastTeamID>139295</GastTeamID>
+       <SpSt>Berlin - Alte Sporthalle des Goethe-Gymnasiums</SpSt>
+       <Ergebnis>6 : 4</Ergebnis>
+       <Kennzeichnung>Verlegt Anderer Spielort </Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037188</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>19</Nr>
+       <Tag>Di</Tag>
+       <Datum>2026-11-03T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>SV Blau-Wei&#223; Petershagen</Heimmannschaft>
+       <HeimTeamID>139429</HeimTeamID>
+       <Gastmannschaft>SV Motor Wildau</Gastmannschaft>
+       <GastTeamID>139544</GastTeamID>
+       <SpSt>Petershagen - Turnhalle der Grundschule</SpSt>
+       <Ergebnis>3 : 7</Ergebnis>
+       <Kennzeichnung>Verlegt </Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037192</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>38</Nr>
+       <Tag>Do</Tag>
+       <Datum>2026-11-05T19:15:00</Datum>
+       <Zeit>19:15</Zeit>
+       <Heimmannschaft>Tennis Borussia</Heimmannschaft>
+       <HeimTeamID>139518</HeimTeamID>
+       <Gastmannschaft>TuS Lichterfelde</Gastmannschaft>
+       <GastTeamID>139534</GastTeamID>
+       <SpSt>Berlin-Neuk&#246;lln - Turnhalle Karl Weise Schule</SpSt>
+       <Ergebnis>5 : 5</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037206</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>37</Nr>
+       <Tag>Fr</Tag>
+       <Datum>2026-11-06T19:00:00</Datum>
+       <Zeit>19:00</Zeit>
+       <Heimmannschaft>Olympischer SC II</Heimmannschaft>
+       <HeimTeamID>139420</HeimTeamID>
+       <Gastmannschaft>TTC Blau-Gold V</Gastmannschaft>
+       <GastTeamID>139598</GastTeamID>
+       <SpSt>Berlin (Sch&#246;neberg) - L&#246;cknitz-Grundschule</SpSt>
+       <Ergebnis>7 : 3</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037205</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>39</Nr>
+       <Tag>Fr</Tag>
+       <Datum>2026-11-06T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>BSV A. d. Wissenschaften</Heimmannschaft>
+       <HeimTeamID>139223</HeimTeamID>
+       <Gastmannschaft>SV Blau-Wei&#223; Petershagen</Gastmannschaft>
+       <GastTeamID>139429</GastTeamID>
+       <SpSt>Berlin - Sophie - Brahe- Schule (Gemeinschaftsschule)</SpSt>
+       <Ergebnis>5 : 5</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037207</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>42</Nr>
+       <Tag>Fr</Tag>
+       <Datum>2026-11-06T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>SV Motor Wildau</Heimmannschaft>
+       <HeimTeamID>139544</HeimTeamID>
+       <Gastmannschaft>SC Eintracht Berlin</Gastmannschaft>
+       <GastTeamID>139295</GastTeamID>
+       <SpSt>Wildau - Ludwig Witth&#246;ft Oberschule  - Wildau</SpSt>
+       <Ergebnis>8 : 2</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037208</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>47</Nr>
+       <Tag>Mi</Tag>
+       <Datum>2026-11-11T19:00:00</Datum>
+       <Zeit>19:00</Zeit>
+       <Heimmannschaft>SG Bergmann-Borsig</Heimmannschaft>
+       <HeimTeamID>139243</HeimTeamID>
+       <Gastmannschaft>SV Lichtenberg 47 II</Gastmannschaft>
+       <GastTeamID>139365</GastTeamID>
+       <SpSt>Berlin - Rosa-Luxemburg-Gymnasium</SpSt>
+       <Ergebnis>8 : 2</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037212</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>44</Nr>
+       <Tag>Do</Tag>
+       <Datum>2026-11-12T19:00:00</Datum>
+       <Zeit>19:00</Zeit>
+       <Heimmannschaft>TuS Lichterfelde</Heimmannschaft>
+       <HeimTeamID>139534</HeimTeamID>
+       <Gastmannschaft>BSV A. d. Wissenschaften</Gastmannschaft>
+       <GastTeamID>139223</GastTeamID>
+       <SpSt>Berlin - Grundschule am Karpfenteich</SpSt>
+       <Ergebnis>8 : 2</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037209</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>46</Nr>
+       <Tag>Fr</Tag>
+       <Datum>2026-11-13T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>SV Motor Wildau</Heimmannschaft>
+       <HeimTeamID>139544</HeimTeamID>
+       <Gastmannschaft>Olympischer SC II</Gastmannschaft>
+       <GastTeamID>139420</GastTeamID>
+       <SpSt>Wildau - Ludwig Witth&#246;ft Oberschule  - Wildau</SpSt>
+       <Ergebnis>4 : 6</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037211</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>60</Nr>
+       <Tag>So</Tag>
+       <Datum>2026-11-15T13:00:00</Datum>
+       <Zeit>13:00</Zeit>
+       <Heimmannschaft>SC Eintracht Berlin</Heimmannschaft>
+       <HeimTeamID>139295</HeimTeamID>
+       <Gastmannschaft>SG Bergmann-Borsig</Gastmannschaft>
+       <GastTeamID>139243</GastTeamID>
+       <SpSt>Berlin-Hellersdorf - Sporthalle der ehemaligen Scheldrick-Grundschule</SpSt>
+       <Ergebnis>8 : 2</Ergebnis>
+       <Kennzeichnung>Verlegt </Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037220</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>45</Nr>
+       <Tag>So</Tag>
+       <Datum>2026-11-15T17:00:00</Datum>
+       <Zeit>17:00</Zeit>
+       <Heimmannschaft>TTC Blau-Gold V</Heimmannschaft>
+       <HeimTeamID>139598</HeimTeamID>
+       <Gastmannschaft>Tennis Borussia</Gastmannschaft>
+       <GastTeamID>139518</GastTeamID>
+       <SpSt>Berlin - Ecke Seestr. &amp; Reinickendorfer Stra&#223;e</SpSt>
+       <Ergebnis>7 : 3</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037210</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>53</Nr>
+       <Tag>Mo</Tag>
+       <Datum>2026-11-16T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>SV Lichtenberg 47 II</Heimmannschaft>
+       <HeimTeamID>139365</HeimTeamID>
+       <Gastmannschaft>SV Blau-Wei&#223; Petershagen</Gastmannschaft>
+       <GastTeamID>139429</GastTeamID>
+       <SpSt>Berlin (Marzahn) - Sporthalle 2 der Grundschule unter dem Regenbogen </SpSt>
+       <Ergebnis>4 : 6</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037216</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>35</Nr>
+       <Tag>Mi</Tag>
+       <Datum>2026-11-18T19:00:00</Datum>
+       <Zeit>19:00</Zeit>
+       <Heimmannschaft>SG Bergmann-Borsig</Heimmannschaft>
+       <HeimTeamID>139243</HeimTeamID>
+       <Gastmannschaft>BSV A. d. Wissenschaften</Gastmannschaft>
+       <GastTeamID>139223</GastTeamID>
+       <SpSt>Berlin - Rosa-Luxemburg-Gymnasium</SpSt>
+       <Ergebnis>7 : 3</Ergebnis>
+       <Kennzeichnung>Verlegt </Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037203</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>50</Nr>
+       <Tag>Do</Tag>
+       <Datum>2026-11-19T19:15:00</Datum>
+       <Zeit>19:15</Zeit>
+       <Heimmannschaft>Tennis Borussia</Heimmannschaft>
+       <HeimTeamID>139518</HeimTeamID>
+       <Gastmannschaft>SV Motor Wildau</Gastmannschaft>
+       <GastTeamID>139544</GastTeamID>
+       <SpSt>Berlin-Neuk&#246;lln - Turnhalle Karl Weise Schule</SpSt>
+       <Ergebnis>5 : 5</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037214</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>49</Nr>
+       <Tag>Fr</Tag>
+       <Datum>2026-11-20T19:00:00</Datum>
+       <Zeit>19:00</Zeit>
+       <Heimmannschaft>Olympischer SC II</Heimmannschaft>
+       <HeimTeamID>139420</HeimTeamID>
+       <Gastmannschaft>SC Eintracht Berlin</Gastmannschaft>
+       <GastTeamID>139295</GastTeamID>
+       <SpSt>Berlin (Sch&#246;neberg) - L&#246;cknitz-Grundschule</SpSt>
+       <Ergebnis>9 : 1</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037213</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>51</Nr>
+       <Tag>Fr</Tag>
+       <Datum>2026-11-20T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>BSV A. d. Wissenschaften</Heimmannschaft>
+       <HeimTeamID>139223</HeimTeamID>
+       <Gastmannschaft>TTC Blau-Gold V</Gastmannschaft>
+       <GastTeamID>139598</GastTeamID>
+       <SpSt>Berlin - Sophie - Brahe- Schule (Gemeinschaftsschule)</SpSt>
+       <Ergebnis>10 : 0</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037215</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>1</Nr>
+       <Tag>So</Tag>
+       <Datum>2026-11-22T10:30:00</Datum>
+       <Zeit>10:30</Zeit>
+       <Heimmannschaft>SC Eintracht Berlin</Heimmannschaft>
+       <HeimTeamID>139295</HeimTeamID>
+       <Gastmannschaft>SV Blau-Wei&#223; Petershagen</Gastmannschaft>
+       <GastTeamID>139429</GastTeamID>
+       <SpSt>Berlin-Hellersdorf - Sporthalle der ehemaligen Scheldrick-Grundschule</SpSt>
+       <Ergebnis>7 : 3</Ergebnis>
+       <Kennzeichnung>Verlegt Heimrechttausch </Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037180</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>56</Nr>
+       <Tag>Do</Tag>
+       <Datum>2026-11-26T19:00:00</Datum>
+       <Zeit>19:00</Zeit>
+       <Heimmannschaft>TuS Lichterfelde</Heimmannschaft>
+       <HeimTeamID>139534</HeimTeamID>
+       <Gastmannschaft>SV Lichtenberg 47 II</Gastmannschaft>
+       <GastTeamID>139365</GastTeamID>
+       <SpSt>Berlin - Grundschule am Karpfenteich</SpSt>
+       <Ergebnis>9 : 1</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037217</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>59</Nr>
+       <Tag>Fr</Tag>
+       <Datum>2026-11-27T19:00:00</Datum>
+       <Zeit>19:00</Zeit>
+       <Heimmannschaft>Olympischer SC II</Heimmannschaft>
+       <HeimTeamID>139420</HeimTeamID>
+       <Gastmannschaft>Tennis Borussia</Gastmannschaft>
+       <GastTeamID>139518</GastTeamID>
+       <SpSt>Berlin (Sch&#246;neberg) - L&#246;cknitz-Grundschule</SpSt>
+       <Ergebnis>9 : 1</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037219</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>58</Nr>
+       <Tag>Fr</Tag>
+       <Datum>2026-11-27T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>SV Motor Wildau</Heimmannschaft>
+       <HeimTeamID>139544</HeimTeamID>
+       <Gastmannschaft>BSV A. d. Wissenschaften</Gastmannschaft>
+       <GastTeamID>139223</GastTeamID>
+       <SpSt>Wildau - Ludwig Witth&#246;ft Oberschule  - Wildau</SpSt>
+       <Ergebnis>10 : 0</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037218</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>64</Nr>
+       <Tag>Mo</Tag>
+       <Datum>2026-11-30T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>SV Lichtenberg 47 II</Heimmannschaft>
+       <HeimTeamID>139365</HeimTeamID>
+       <Gastmannschaft>TTC Blau-Gold V</Gastmannschaft>
+       <GastTeamID>139598</GastTeamID>
+       <SpSt>Berlin (Marzahn) - Sporthalle 2 der Grundschule unter dem Regenbogen </SpSt>
+       <Ergebnis>7 : 3</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037223</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>66</Nr>
+       <Tag>Mi</Tag>
+       <Datum>2026-12-02T19:00:00</Datum>
+       <Zeit>19:00</Zeit>
+       <Heimmannschaft>SG Bergmann-Borsig</Heimmannschaft>
+       <HeimTeamID>139243</HeimTeamID>
+       <Gastmannschaft>SV Blau-Wei&#223; Petershagen</Gastmannschaft>
+       <GastTeamID>139429</GastTeamID>
+       <SpSt>Berlin - Rosa-Luxemburg-Gymnasium</SpSt>
+       <Ergebnis>6 : 4</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037224</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>61</Nr>
+       <Tag>Do</Tag>
+       <Datum>2026-12-03T19:15:00</Datum>
+       <Zeit>19:15</Zeit>
+       <Heimmannschaft>Tennis Borussia</Heimmannschaft>
+       <HeimTeamID>139518</HeimTeamID>
+       <Gastmannschaft>SC Eintracht Berlin</Gastmannschaft>
+       <GastTeamID>139295</GastTeamID>
+       <SpSt>Berlin-Neuk&#246;lln - Turnhalle Karl Weise Schule</SpSt>
+       <Ergebnis>9 : 1</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037221</Link>
+     </Spiel>
+   <Spiel>
+       <Staffelname>Bezirksliga C</Staffelname>
+       <Nr>62</Nr>
+       <Tag>Fr</Tag>
+       <Datum>2026-12-04T19:30:00</Datum>
+       <Zeit>19:30</Zeit>
+       <Heimmannschaft>BSV A. d. Wissenschaften</Heimmannschaft>
+       <HeimTeamID>139223</HeimTeamID>
+       <Gastmannschaft>Olympischer SC II</Gastmannschaft>
+       <GastTeamID>139420</GastTeamID>
+       <SpSt>Berlin - Sophie - Brahe- Schule (Gemeinschaftsschule)</SpSt>
+       <Ergebnis>1 : 9</Ergebnis>
+       <Kennzeichnung></Kennzeichnung>
+       <Link>https://BeTTV.tischtennislive.de/?L1=Ergebnisse&amp;L2=TTStaffeln&amp;L2P=21917&amp;L3=Spielbericht&amp;L3P=1037222</Link>
+     </Spiel>
+     </Content>
+   </Spielplan>

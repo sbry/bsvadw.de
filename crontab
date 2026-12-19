@@ -23,3 +23,5 @@
 # m h  dom mon dow   command
 55 * * * * bash /home/justin/workspace/bsvadw.de/cron_push_ics.sh
 
+# Daily BETTV results + LivePZ sync and static JSON upload (on the runner host)
+17 5 * * * bash /home/justin/workspace/bsvadw.de/cron_bettv.sh

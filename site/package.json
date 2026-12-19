@@ -3,9 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build && mkdir -p ../home/html/ && rsync -avhz --delete out/ ../home/html/",
-    "start": "next start"
+    "dev": "npm run link-bettv-data && next dev",
+    "build": "npm run unlink-bettv-data && next build && mkdir -p ../home/html/ && rsync -avhz --delete --exclude bettv-data out/ ../home/html/",
+    "start": "next start",
+    "link-bettv-data": "ln -sfn ../../bettv-data/public public/bettv-data",
+    "unlink-bettv-data": "rm -f public/bettv-data"
   },
   "dependencies": {
     "@fullcalendar/core": "^6.1.10",

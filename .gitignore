@@ -93,3 +93,9 @@ site/public/images/galerie24
 /.python-version
 /site/public/.env
 /python-venv/
+
+# BETTV daily job data (SQLite DB, local export, logs)
+/bettv-data/
+
+# Dev-only link to the daily BETTV export
+/site/public/bettv-data

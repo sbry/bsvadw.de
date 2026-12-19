@@ -4,12 +4,15 @@ This repository contains the source code and deployment scripts for the [BSV AdW
 
 ## Project Structure
 
-The project is divided into two main parts:
+The project is organized as follows:
 
 - **`site/`**: The Next.js source code for the website.
 - **`home/`**: Contains the static exported site and public assets.
   - `home/html/`: The destination for the static build (`site/out` is synced here).
   - `home/public/`: Stores shared public assets, including downloaded `.ics` calendar files.
+- **`bettv/`**: Daily incremental BETTV scraper, SQLite store, JSON exporter and FTPS publisher.
+  See [`bettv/README.md`](bettv/README.md).
+- **`bettv-data/`** (not committed): SQLite database, run lock, logs and local `bettv.json` export.
 
 ## Development
 
@@ -60,11 +63,15 @@ A `.env` file (or exported environment variables) is required for the sync scrip
 - **`cron_push_ics.sh`**: A script designed to be run via cron that pulls and then pushes the ICS files.
 
 ### Automation
-A `crontab` file is included in the root, showing the scheduled task for updating calendars:
+A `crontab` file is included in the root, showing the scheduled tasks:
 ```cron
-55 * * * * bash /path/to/cron_push_ics.sh
+55 * * * * bash /path/to/cron_push_ics.sh   # calendars, hourly
+17 5 * * * bash /path/to/cron_bettv.sh      # BETTV results/LPZ, daily
 ```
-This updates the calendars on the production server every hour at minute 55.
+The BETTV job runs on this host, keeps its SQLite database in `bettv-data/`, exports a
+single static `bettv.json`, and uploads it over FTPS to `/html/bettv-data/` on the web
+server. The web server only serves that file; it needs no database or cron job. Full setup
+and configuration are in [`bettv/README.md`](bettv/README.md).
 
 ## Testing the Contact Form
 
