@@ -25,7 +25,7 @@ const Header = () => {
                     />
                 </a>
             </div>
-            <nav className="px-2 sm:px-4 pt-1 nav-text-clamp flex justify-between items-center">
+            <nav className="px-2 sm:px-4 py-2 nav-text-clamp flex justify-between items-center">
                 <div className="flex gap-2 sm:gap-4 min-w-0 flex-1">
                     <ActiveLink
                         key={'Kontakt'}
